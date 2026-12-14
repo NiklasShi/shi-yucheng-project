@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Chicago Trip Budget</title>
+  <script src="js/script.js" defer></script>
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+  <header>
+    <nav>
+      <a href="index.html">Travel Guide</a>
+      <a href="tool.html" aria-current="page">Trip Budget</a>
+    </nav>
+  </header>
+  <main>
+    <h1>Trip Budget</h1>
+    <p>Enter your travel costs in US dollars. The extra cost is added only on the first day.</p>
+    <label for="days">Days in Chicago (1–31)</label>
+    <input type="number" id="days" min="1" max="31" value="3" required>
+    <label for="daily">Daily spending ($)</label>
+    <input type="number" id="daily" min="0" max="9999999" step="0.01" value="85" required>
+    <label for="budget">Total budget ($)</label>
+    <input type="number" id="budget" min="0" max="9999999" step="0.01" value="300" required>
+    <label for="extra">One-time extra on day one</label>
+    <select id="extra">
+      <option value="0">No extra cost</option>
+      <option value="25">Souvenirs (+$25)</option>
+      <option value="50">Special dinner (+$50)</option>
+    </select>
+    <button type="button" id="calculate">Calculate</button>
+
+    <h2>Results</h2>
+    <div id="results" aria-live="polite">
+      <p>Click <strong>Calculate</strong> to see your total and daily costs.</p>
+    </div>
+  </main>
+  <footer>Chicago Travel Guide</footer>
+</body>
+</html>
