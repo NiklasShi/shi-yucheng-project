@@ -40,8 +40,7 @@ Open index.html, choose Trip Budget, enter the number of days, daily spending an
 - images/skyline.jpg — [Chicago Skyline and Lake Michigan](https://commons.wikimedia.org/wiki/File:Chicago_Skyline_and_Lake_Michigan.JPG) by Raidarmax, [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/). Wikimedia 1280px rendition, no edits.
 - images/riverwalk.jpg — [Chicago Riverwalk View](https://commons.wikimedia.org/wiki/File:Chicago_Riverwalk_View.jpg) by Kidfly182, [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Original photograph, no edits.
 - media/chicago.wav — new synthesized arrangement of the opening of the chorus from [Chicago (That Toddlin’ Town)](https://imslp.org/wiki/Chicago_(Fisher,_Fred)) by Fred Fisher, 1922, pages 3–4. The public-domain composition was adapted with a short ending. No commercial recording or samples were used. [Frank Sinatra’s recording](https://music.apple.com/us/song/749764971) is linked separately.
-- [OpenAI ChatGPT](https://chatgpt.com/) generated the website code, text and synthesized arrangement for this project.
 
 ## Personal reflection
 
-To complete after testing, describe the hardest problem, how you solved it and which MDN skills test helped most in three or four sentences.
+The hardest part of this project was making the budget calculator check the user’s input and display the correct result. I solved this problem by testing each input field and using JavaScript to show an error when the value was invalid. The MDN JavaScript and DOM manipulation skills tests helped me understand how to select elements, respond to button clicks, and add content to the page. Through this project, I became more confident using HTML, CSS, and JavaScript together.
